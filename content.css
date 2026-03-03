@@ -1,0 +1,27 @@
+/* UngluedTube - content.css */
+/* Unconditionally hide YouTube recommendations */
+
+ytd-rich-grid-renderer {
+    display: none !important;
+    /* Home feed */
+}
+
+#secondary {
+    display: none !important;
+    /* Sidebar recommendations container */
+}
+
+ytd-watch-next-sidebar-renderer {
+    display: none !important;
+    /* Sidebar recommendations content */
+}
+
+ytd-compact-autoplay-renderer {
+    display: none !important;
+    /* Up next autoplay list */
+}
+
+ytd-endscreen-renderer {
+    display: none !important;
+    /* End screen recommendations */
+}
